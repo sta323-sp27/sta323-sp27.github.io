@@ -9,7 +9,7 @@ schedule:
 
 - week: 1
   day: 4
-  lecture: "First lecture"
+  lecture: "Welcome & Types in R"
 
 - week: 2
   day: 1
@@ -18,9 +18,11 @@ schedule:
 
 - week: 2
   day: 2
+  lecture: "Vectorization & Control Flow"
 
 - week: 2
   day: 4
+  lecture: "Lists, Attributes, & S3"
 
 - week: 3
   day: 1
@@ -29,9 +31,11 @@ schedule:
 
 - week: 3
   day: 2
+  lecture: "Subsetting"
 
 - week: 3
   day: 4
+  lecture: "R Packages"
 
 - week: 4
   day: 1
@@ -40,9 +44,11 @@ schedule:
 
 - week: 4
   day: 2
+  lecture: "Testing with testthat"
 
 - week: 4
   day: 4
+  lecture: "LLMs & R"
 
 - week: 5
   day: 1
@@ -51,9 +57,11 @@ schedule:
 
 - week: 5
   day: 2
+  lecture: "Tidy data - dplyr & tidyr"
 
 - week: 5
   day: 4
+  lecture: "Functional programming - purrr"
 
 - week: 6
   day: 1
@@ -62,9 +70,11 @@ schedule:
 
 - week: 6
   day: 2
+  lecture: "Visualization with ggplot2"
 
 - week: 6
   day: 4
+  lecture: "Visualization Design"
 
 - week: 7
   day: 1
@@ -73,9 +83,11 @@ schedule:
 
 - week: 7
   day: 2
+  lecture: "Text processing & Regular expressions"
 
 - week: 7
   day: 4
+  lecture: "Web scraping"
 
 - week: 8
   day: 1
@@ -84,9 +96,11 @@ schedule:
 
 - week: 8
   day: 2
+  lecture: "Web APIs"
 
 - week: 8
   day: 4
+  lecture: "Profiling & Parallelization"
 
 - week: 9
   day: 1
@@ -95,9 +109,11 @@ schedule:
 
 - week: 9
   day: 2
+  lecture: "filesystems, Dennys & LQ scraping"
 
 - week: 9
   day: 4
+  lecture: "make"
 
 - week: 9
   day: 5
@@ -124,9 +140,11 @@ schedule:
 
 - week: 11
   day: 2
+  lecture: "Shiny"
 
 - week: 11
   day: 4
+  lecture: "bslib, dynamic UIs, and publishing"
 
 - week: 12
   day: 1
@@ -135,9 +153,11 @@ schedule:
 
 - week: 12
   day: 2
+  lecture: "Databases & dplyr"
 
 - week: 12
   day: 4
+  lecture: "DuckDB & SQL"
 
 - week: 13
   day: 1
@@ -146,9 +166,11 @@ schedule:
 
 - week: 13
   day: 2
+  lecture: "Tidy Models"
 
 - week: 13
   day: 4
+  lecture: "Tidy Models (cont.)"
 
 - week: 13
   day: 6
@@ -162,9 +184,11 @@ schedule:
 
 - week: 14
   day: 2
+  lecture: "Optimization"
 
 - week: 14
   day: 4
+  lecture: "Optimization (cont.)"
 
 - week: 14
   day: 6
@@ -178,9 +202,11 @@ schedule:
 
 - week: 15
   day: 2
+  lecture: "Gradient Descent"
 
 - week: 15
   day: 4
+  lecture: "Neural Networks with torch & luz"
 
 - week: 16
   day: 1

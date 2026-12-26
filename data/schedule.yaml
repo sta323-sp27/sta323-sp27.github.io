@@ -4,214 +4,206 @@ schedule:
 
 - week: 1
   day: 3
-  lecture: "No lab (Duke follows a Monday schedule)"
-  lab: true
+  lecture: "No lab (Monday schedule)"
+  no_meeting: true
 
 - week: 1
   day: 4
-  lecture: "Welcome & Types in R"
+  lecture: "Welcome"
 
 - week: 2
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "GitHub setup and FizzBuzz"
 
 - week: 2
   day: 2
-  lecture: "Vectorization & Control Flow"
+  lecture: "Types in R"
 
 - week: 2
   day: 4
-  lecture: "Lists, Attributes, & S3"
+  lecture: "Vectorization & Control Flow"
 
 - week: 3
   day: 1
   lecture: "Martin Luther King Jr. Day (no classes)"
-  lab: true
+  no_meeting: true
 
 - week: 3
   day: 2
-  lecture: "Subsetting"
+  lecture: "Lists, Attributes, & S3"
 
 - week: 3
   day: 4
+  lecture: "Subsetting"
+
+- week: 4
+  day: 1
+  lab: true
+  topic: "S3 methods and debugging"
+
+- week: 4
+  day: 2
   lecture: "R Packages"
 
 - week: 4
-  day: 1
-  lecture: "Lab"
-  lab: true
-
-- week: 4
-  day: 2
+  day: 4
   lecture: "Testing with testthat"
 
-- week: 4
-  day: 4
-  lecture: "LLMs & R"
-
 - week: 5
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Package structure, documentation, and unit tests"
 
 - week: 5
   day: 2
-  lecture: "Tidy data - dplyr & tidyr"
+  lecture: "Reshaping, joining, and summarizing data with dplyr & tidyr"
 
 - week: 5
   day: 4
-  lecture: "Functional programming - purrr"
+  lecture: "Tidying nested data with purrr"
 
 - week: 6
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Reshaping and nested data"
 
 - week: 6
   day: 2
-  lecture: "Visualization with ggplot2"
+  lecture: "Visualization design with ggplot2"
 
 - week: 6
   day: 4
-  lecture: "Visualization Design"
+  exam: 1
 
 - week: 7
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Data analysis and visualization"
 
 - week: 7
   day: 2
-  lecture: "Text processing & Regular expressions"
+  lecture: "Text processing with regular expressions"
 
 - week: 7
   day: 4
-  lecture: "Web scraping"
+  lecture: "Web scraping and HTML parsing"
 
 - week: 8
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Gradebook transformations"
 
 - week: 8
   day: 2
-  lecture: "Web APIs"
+  lecture: "Web APIs, JSON, and caching downloads"
 
 - week: 8
   day: 4
-  lecture: "Profiling & Parallelization"
+  lecture: "Reproducible scraping pipelines with make"
 
 - week: 9
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Scraping, caching, and Makefile dependencies"
 
 - week: 9
   day: 2
-  lecture: "filesystems, Dennys & LQ scraping"
+  lecture: "Denny’s and La Quinta: caching and parsing location pages"
 
 - week: 9
   day: 4
-  lecture: "make"
-
-- week: 9
-  day: 5
-  lecture: "Spring recess begins at 7 p.m."
-  lab: true
+  lecture: "Nearest-location analysis, profiling, and parallelization"
 
 - week: 10
   day: 1
   lecture: "No lab (spring recess)"
-  lab: true
+  no_meeting: true
 
 - week: 10
   day: 2
   lecture: "No lecture (spring recess)"
+  no_meeting: true
 
 - week: 10
   day: 4
   lecture: "No lecture (spring recess)"
+  no_meeting: true
 
 - week: 11
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Distance calculations, performance, and reproducibility"
 
 - week: 11
   day: 2
-  lecture: "Shiny"
+  lecture: "Shiny: reactive grade reports"
 
 - week: 11
   day: 4
-  lecture: "bslib, dynamic UIs, and publishing"
+  lecture: "Shiny and bslib: dynamic inputs and grade weights"
 
 - week: 12
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Shiny interfaces and reactivity"
 
 - week: 12
   day: 2
-  lecture: "Databases & dplyr"
+  lecture: "Gradebook queries with DuckDB, SQL, and dbplyr"
 
 - week: 12
   day: 4
-  lecture: "DuckDB & SQL"
+  exam: 2
 
 - week: 13
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Database integration and grade calculations"
 
 - week: 13
   day: 2
-  lecture: "Tidy Models"
+  lecture: "Tidymodels: preprocessing and baseline models"
 
 - week: 13
   day: 4
-  lecture: "Tidy Models (cont.)"
-
-- week: 13
-  day: 6
-  lecture: "Duke optional make-up day (no course meeting scheduled)"
-  lab: true
+  lecture: "Tidymodels: resampling and model evaluation"
 
 - week: 14
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Tidymodels, preprocessing, and baseline evaluation"
 
 - week: 14
   day: 2
-  lecture: "Optimization"
+  lecture: "Loss functions and numerical optimization"
 
 - week: 14
   day: 4
-  lecture: "Optimization (cont.)"
-
-- week: 14
-  day: 6
-  lecture: "Duke optional make-up day (no course meeting scheduled)"
-  lab: true
+  lecture: "Model fitting with optim()"
 
 - week: 15
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Implementing and comparing optimization methods"
 
 - week: 15
   day: 2
-  lecture: "Gradient Descent"
+  lecture: "Gradient descent and convergence"
 
 - week: 15
   day: 4
-  lecture: "Neural Networks with torch & luz"
+  lecture: "Neural networks with torch & luz (extension)"
 
 - week: 16
   day: 1
-  lecture: "Lab"
   lab: true
+  topic: "Exam 3 practice and review"
 
 - week: 16
   day: 2
+  lecture: "Model fitting and optimization review"
+
+- week: 17
+  day: 5
+  exam: 3

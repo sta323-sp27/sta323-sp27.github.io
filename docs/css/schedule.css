@@ -3,6 +3,11 @@
    ========================================================================== */
 
 .schedule-tbl {
+  --schedule-icon-width: 1.8rem;
+  --schedule-icon-inset: 1px;
+  --schedule-group-gap: 8px;
+  position: relative;
+  overflow-x: auto;
   padding: 20px;
   background: #fff;
   border: 1px solid #ccc;
@@ -47,20 +52,22 @@
 }
 
 
+.schedule-tbl th:first-child,
+.schedule-tbl .schedule-week {
+  text-align: center;
+}
+
 .schedule-tbl .schedule-week {
   white-space: nowrap;
   font-size: 0.8em;
-  text-align: center;
 }
 
 
 .schedule-tbl .schedule-date {
-  white-space: nowrap;
   font-size: 0.8em;
 }
 
-.schedule-tbl .schedule-slides {
-  white-space: nowrap;
+.schedule-tbl .schedule-slide {
   font-size: 1em;
 }
 
@@ -84,4 +91,113 @@
 
 .schedule-tbl .schedule-notes {
   font-size: 0.8em;
+}
+
+.schedule-tbl :is(.schedule-slide, .schedule-homework-heading, .schedule-homework-cell) {
+  width: var(--schedule-icon-width);
+  padding-inline: var(--schedule-icon-inset);
+  text-align: center;
+}
+
+.schedule-tbl :is(.schedule-date-heading, .schedule-date) {
+  width: 1%;
+  padding-inline-end: var(--schedule-group-gap);
+  white-space: nowrap;
+}
+
+.schedule-tbl :is(.schedule-lecture-heading, .schedule-title) {
+  padding-inline-start: var(--schedule-group-gap);
+}
+
+.schedule-homework-ranges {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  pointer-events: none;
+}
+
+.schedule-homework-ranges .schedule-homework-range {
+  position: absolute;
+  inset-inline: var(--schedule-icon-inset);
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: #234866;
+  font-size: 0.68rem;
+  line-height: 1;
+}
+
+.schedule-homework-range::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #8aaccb;
+  border-radius: 0.65rem;
+  background: rgb(191 217 244 / 55%);
+}
+
+.schedule-homework-label {
+  position: relative;
+}
+
+.schedule-homework-range.has-shared-rows::before {
+  clip-path: polygon(
+    0 var(--shared-start),
+    calc(50% + 0.5px) var(--shared-start),
+    calc(50% + 0.5px) 0,
+    100% 0,
+    100% calc(100% - var(--shared-end)),
+    calc(50% - 0.5px) calc(100% - var(--shared-end)),
+    calc(50% - 0.5px) 100%,
+    0 100%
+  );
+}
+
+.schedule-homework-ranges .schedule-homework-range[hidden] {
+  display: none;
+}
+
+.schedule-homework-tooltip {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translateY(-50%);
+  display: grid;
+  gap: 0.25rem;
+  width: max-content;
+  max-width: min(13rem, 45vw);
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #8aaccb;
+  border-radius: 0.45rem;
+  background: #fff;
+  color: #234866;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  font-size: 0.8rem;
+  line-height: 1.25;
+  visibility: hidden;
+}
+
+.schedule-homework-range.is-hovered,
+.schedule-homework-range:focus {
+  z-index: 1;
+}
+
+.schedule-homework-range.is-hovered .schedule-homework-tooltip,
+.schedule-homework-range:focus .schedule-homework-tooltip {
+  visibility: visible;
+}
+
+@media (max-width: 640px) {
+  .schedule-tbl {
+    padding: 8px;
+  }
+
+  .schedule-tbl td,
+  .schedule-tbl th {
+    padding-inline: 5px;
+  }
 }

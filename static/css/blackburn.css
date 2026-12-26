@@ -37,6 +37,32 @@ section h4 {
   margin: 1.5em 0em 0em 0em;
 }
 
+.homework-table {
+  border-collapse: collapse;
+  margin: 0.75em 0;
+}
+
+.homework-table caption {
+  padding-bottom: 0.4em;
+  text-align: left;
+}
+
+.homework-table th,
+.homework-table td {
+  border-bottom: 1px solid #e7e7e7;
+  padding: 0.4em 0.75em;
+  text-align: left;
+  vertical-align: top;
+}
+
+.homework-table th[scope="row"] {
+  font-weight: normal;
+}
+
+.homework-table time {
+  white-space: nowrap;
+}
+
 .active {
   color: #262626;
 }

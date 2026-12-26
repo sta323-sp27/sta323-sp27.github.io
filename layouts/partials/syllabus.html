@@ -1,5 +1,4 @@
 <h2>Syllabus</h2>
-<p>{{ .Params.course }} · {{ .Params.credits }} · <a href="{{ .Params.links.catalog }}">Duke course catalog</a></p>
 
 <h4>Instructor</h4>
 
@@ -48,9 +47,23 @@ for university-wide dates.</p>
 
 <p>You will be assigned larger programming tasks throughout the semester (roughly every two weeks). These assignments will be completed either in a team or individually. </p>
 
+{{ partial "homework-table.html" .Params.homework }}
+
+{{ with .Params.homework_due_time }}
+<p>Homework is due at {{ . }} on the listed date.</p>
+{{ end }}
+
 <p>Students are expected to make use of the course repositories on GitHub as their central collaborative platform. Commits to this repository will be used as a metric (one of several) of each team member's relative contribution for each homework.</p>
 
-<p>You will complete two individual midterms with short programming tasks based on course material. We’ll share the format and dates in advance. You must attempt both midterms to pass the course.</p>
+<p>You will complete three individual exams with short programming tasks based on course material. You must attempt all three exams to pass the course.</p>
+
+{{ with .Params.exams }}
+<ul>
+  {{ range . }}
+  <li>{{ .name }} on <time datetime="{{ .date }}">{{ dateFormat "Monday, January 2" .date }}</time>{{ with .when }}, {{ . }}{{ end }}{{ with .topics }}<br>{{ . }}{{ end }}</li>
+  {{ end }}
+</ul>
+{{ end }}
 
 
 <h4>Quizzes</h4>
@@ -62,11 +75,6 @@ These quizzes will be completed individually in lecture using pen and paper and 
 be some weeks with two quizzes. Quiz grades will be partially based on attendance (turning in the quiz) and partially based on correctness. 
 Your 3-5 lowest quiz grades will be dropped when calculating your final course grade. This policy is meant to cover any quizzes you might miss for any 
 excused or unexcused absences from lecture.</p>
-
-
-<h4>Final Project:</h4>
-
-<p>You will form your own team of 1-5 students and will be responsible for the completion of an open ended final project for this course, the goal of which is to tackle an "interesting" problem using the tools and techniques covered in this class. Additional details on the project will be provided as the course progresses. You must complete a final project in order to pass this course.</p>
 
 
 <h4>Teams:</h4>

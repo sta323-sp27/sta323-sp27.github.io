@@ -52,16 +52,58 @@ params:
   assignments:
     - name: Homework
       type: Team or individual
-      value: 30%
+      value: 20%
     - name: Midterms
       type: Individual
-      value: 40%
-    - name: Final project
-      type: Groups of 1–5
-      value: 10%
+      value: 65%
     - name: Quizzes
       type: Individual
-      value: 20%
+      value: 15%
+  homework_due_time: "11:59 p.m."
+  homework:
+    - id: "HW1"
+      name: "FizzBuzz and S3"
+      labs: [1, 2]
+      release: "2027-01-11"
+      due: "2027-01-25"
+    - id: "HW2"
+      name: "Package and test HW1"
+      labs: [3]
+      release: "2027-01-26"
+      due: "2027-02-04"
+    - id: "HW3"
+      name: "Tidy data and visualization"
+      labs: [4, 5, 6]
+      release: "2027-02-05"
+      due: "2027-02-22"
+    - id: "HW4"
+      name: "Denny’s and La Quinta"
+      labs: [7, 8]
+      release: "2027-02-23"
+      due: "2027-03-18"
+    - id: "HW5"
+      name: "Shiny gradebook"
+      labs: [9, 10]
+      release: "2027-03-19"
+      due: "2027-04-02"
+    - id: "HW6"
+      name: "Model fitting and optimization"
+      labs: [11, 12]
+      release: "2027-04-05"
+      due: "2027-04-20"
+  exams:
+    - name: "Exam 1"
+      topics: "R fundamentals, S3, packages, testing, and core data manipulation"
+      date: "2027-02-11"
+      when: "during lecture"
+    - name: "Exam 2"
+      topics: "Visualization, text processing, web scraping, APIs, reproducibility, and performance"
+      date: "2027-03-25"
+      when: "during lecture"
+    - name: "Exam 3"
+      topics: "Shiny, databases, modeling, and optimization"
+      date: "2027-04-30"
+      when: "2–5 p.m. (final exam slot)"
   classroom:
     lecture:
       section: "001"

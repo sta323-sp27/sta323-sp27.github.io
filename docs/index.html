@@ -67,26 +67,24 @@
           <section class="schedule", id="schedule">
           <h2>Schedule</h2>
 
+
 <div class="schedule-tbl">
   <table>
-    <colgroup>
-      <col style="width:auto">
-      <col style="width:auto">
-      <col style="width:auto">
-      <col style="width:auto">
-      <col style="width:auto">
-      <col style="width:auto">
-      <col style="width:2.5%">
-    </colgroup> 
     <thead>
       <tr>
         <th>Week</th>
-        <th>Date</th>
-        <th></th>
-        <th>Lecture</th>
+        <th class="schedule-date-heading" scope="col">Date</th>
+        
+        <th class="schedule-slide" scope="col" aria-label="HTML slides"></th>
+        
+        <th class="schedule-slide" scope="col" aria-label="PDF slides"></th>
+        
+        <th class="schedule-slide" scope="col" aria-label="Slide source"></th>
+        
+        <th class="schedule-homework-heading" scope="col" aria-label="Homework"></th>
+        <th class="schedule-lecture-heading">Lecture</th>
         <th>Readings</th>
         
-        <th></th>
       </tr>
     </thead>
     <tbody>
@@ -95,11 +93,14 @@
       
       
       
+      
+        
+        
         
         
         
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-06">
           <td class="schedule-week"> 
             
               1
@@ -111,24 +112,106 @@
               Wed, Jan 6
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">No lab (Duke follows a Monday schedule) </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+            <ul class="schedule-homework-ranges" aria-label="Homework date ranges" hidden>
+              
+              <li class="schedule-homework-range" data-release="2027-01-11" data-due="2027-01-25"
+                  tabindex="0" aria-describedby="schedule-homework-HW1">
+                <span class="schedule-homework-label">HW1</span>
+                <span class="schedule-homework-tooltip" id="schedule-homework-HW1" role="tooltip">
+                  <strong>FizzBuzz and S3</strong>
+                  <span>Out <time datetime="2027-01-11">Mon, Jan 11</time></span>
+                  <span>Due <time datetime="2027-01-25">Mon, Jan 25</time>, 11:59 p.m.</span>
+                </span>
+              </li>
+              
+              <li class="schedule-homework-range" data-release="2027-01-26" data-due="2027-02-04"
+                  tabindex="0" aria-describedby="schedule-homework-HW2">
+                <span class="schedule-homework-label">HW2</span>
+                <span class="schedule-homework-tooltip" id="schedule-homework-HW2" role="tooltip">
+                  <strong>Package and test HW1</strong>
+                  <span>Out <time datetime="2027-01-26">Tue, Jan 26</time></span>
+                  <span>Due <time datetime="2027-02-04">Thu, Feb 4</time>, 11:59 p.m.</span>
+                </span>
+              </li>
+              
+              <li class="schedule-homework-range" data-release="2027-02-05" data-due="2027-02-22"
+                  tabindex="0" aria-describedby="schedule-homework-HW3">
+                <span class="schedule-homework-label">HW3</span>
+                <span class="schedule-homework-tooltip" id="schedule-homework-HW3" role="tooltip">
+                  <strong>Tidy data and visualization</strong>
+                  <span>Out <time datetime="2027-02-05">Fri, Feb 5</time></span>
+                  <span>Due <time datetime="2027-02-22">Mon, Feb 22</time>, 11:59 p.m.</span>
+                </span>
+              </li>
+              
+              <li class="schedule-homework-range" data-release="2027-02-23" data-due="2027-03-18"
+                  tabindex="0" aria-describedby="schedule-homework-HW4">
+                <span class="schedule-homework-label">HW4</span>
+                <span class="schedule-homework-tooltip" id="schedule-homework-HW4" role="tooltip">
+                  <strong>Denny’s and La Quinta</strong>
+                  <span>Out <time datetime="2027-02-23">Tue, Feb 23</time></span>
+                  <span>Due <time datetime="2027-03-18">Thu, Mar 18</time>, 11:59 p.m.</span>
+                </span>
+              </li>
+              
+              <li class="schedule-homework-range" data-release="2027-03-19" data-due="2027-04-02"
+                  tabindex="0" aria-describedby="schedule-homework-HW5">
+                <span class="schedule-homework-label">HW5</span>
+                <span class="schedule-homework-tooltip" id="schedule-homework-HW5" role="tooltip">
+                  <strong>Shiny gradebook</strong>
+                  <span>Out <time datetime="2027-03-19">Fri, Mar 19</time></span>
+                  <span>Due <time datetime="2027-04-02">Fri, Apr 2</time>, 11:59 p.m.</span>
+                </span>
+              </li>
+              
+              <li class="schedule-homework-range" data-release="2027-04-05" data-due="2027-04-20"
+                  tabindex="0" aria-describedby="schedule-homework-HW6">
+                <span class="schedule-homework-label">HW6</span>
+                <span class="schedule-homework-tooltip" id="schedule-homework-HW6" role="tooltip">
+                  <strong>Model fitting and optimization</strong>
+                  <span>Out <time datetime="2027-04-05">Mon, Apr 5</time></span>
+                  <span>Due <time datetime="2027-04-20">Tue, Apr 20</time>, 11:59 p.m.</span>
+                </span>
+              </li>
+              
+            </ul>
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              <em>No lab (Monday schedule)</em>
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-07">
           <td class="schedule-week"> 
             
             
@@ -138,42 +221,70 @@
               Thu, Jan 7
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Welcome & Types in R </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Welcome
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-11">
           <td class="schedule-week"> 
             
               2
@@ -185,24 +296,43 @@
               Mon, Jan 11
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 1
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-12">
           <td class="schedule-week"> 
             
             
@@ -212,42 +342,70 @@
               Tue, Jan 12
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Vectorization & Control Flow </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Types in R
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-14">
           <td class="schedule-week"> 
             
             
@@ -257,42 +415,70 @@
               Thu, Jan 14
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Lists, Attributes, & S3 </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Vectorization & Control Flow
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-18">
           <td class="schedule-week"> 
             
               3
@@ -304,24 +490,42 @@
               Mon, Jan 18
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Martin Luther King Jr. Day (no classes) </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              <em>Martin Luther King Jr. Day (no classes)</em>
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-19">
           <td class="schedule-week"> 
             
             
@@ -331,42 +535,70 @@
               Tue, Jan 19
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Subsetting </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Lists, Attributes, & S3
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-21">
           <td class="schedule-week"> 
             
             
@@ -376,42 +608,70 @@
               Thu, Jan 21
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">R Packages </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Subsetting
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-25">
           <td class="schedule-week"> 
             
               4
@@ -423,24 +683,43 @@
               Mon, Jan 25
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 2
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-26">
           <td class="schedule-week"> 
             
             
@@ -450,42 +729,70 @@
               Tue, Jan 26
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Testing with testthat </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              R Packages
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-01-28">
           <td class="schedule-week"> 
             
             
@@ -495,42 +802,70 @@
               Thu, Jan 28
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">LLMs & R </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Testing with testthat
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-01">
           <td class="schedule-week"> 
             
               5
@@ -542,24 +877,43 @@
               Mon, Feb 1
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 3
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-02">
           <td class="schedule-week"> 
             
             
@@ -569,42 +923,70 @@
               Tue, Feb 2
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Tidy data - dplyr & tidyr </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Reshaping, joining, and summarizing data with dplyr & tidyr
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-04">
           <td class="schedule-week"> 
             
             
@@ -614,42 +996,70 @@
               Thu, Feb 4
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Functional programming - purrr </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Tidying nested data with purrr
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-08">
           <td class="schedule-week"> 
             
               6
@@ -661,24 +1071,43 @@
               Mon, Feb 8
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 4
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-09">
           <td class="schedule-week"> 
             
             
@@ -688,42 +1117,73 @@
               Tue, Feb 9
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Visualization with ggplot2 </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Visualization design with ggplot2
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
+          
+          
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-11">
           <td class="schedule-week"> 
             
             
@@ -733,42 +1193,42 @@
               Thu, Feb 11
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-              
-              
-              
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
-              
-            
-
           </td>
-          <td class="schedule-title">Visualization Design </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              <strong>Exam 1 · during lecture</strong>
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-15">
           <td class="schedule-week"> 
             
               7
@@ -780,24 +1240,43 @@
               Mon, Feb 15
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 5
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-16">
           <td class="schedule-week"> 
             
             
@@ -807,42 +1286,70 @@
               Tue, Feb 16
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Text processing & Regular expressions </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Text processing with regular expressions
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-18">
           <td class="schedule-week"> 
             
             
@@ -852,42 +1359,70 @@
               Thu, Feb 18
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Web scraping </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Web scraping and HTML parsing
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-22">
           <td class="schedule-week"> 
             
               8
@@ -899,24 +1434,43 @@
               Mon, Feb 22
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 6
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-23">
           <td class="schedule-week"> 
             
             
@@ -926,42 +1480,70 @@
               Tue, Feb 23
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Web APIs </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Web APIs, JSON, and caching downloads
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-02-25">
           <td class="schedule-week"> 
             
             
@@ -971,42 +1553,70 @@
               Thu, Feb 25
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Profiling & Parallelization </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Reproducible scraping pipelines with make
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-01">
           <td class="schedule-week"> 
             
               9
@@ -1018,24 +1628,43 @@
               Mon, Mar 1
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 7
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-02">
           <td class="schedule-week"> 
             
             
@@ -1045,42 +1674,70 @@
               Tue, Mar 2
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">filesystems, Dennys & LQ scraping </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Denny’s and La Quinta: caching and parsing location pages
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-04">
           <td class="schedule-week"> 
             
             
@@ -1090,69 +1747,70 @@
               Thu, Mar 4
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">make </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Nearest-location analysis, profiling, and parallelization
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
-
-        <tr class="schedule-other">
-          <td class="schedule-week"> 
-            
-            
-          </td>
-          <td class="schedule-date">
-            
-              Fri, Mar 5
-            
-          </td>
-          <td class="schedule-slides">
-            
-            
-
-          </td>
-          <td class="schedule-title">Spring recess begins at 7 p.m. </td>
-          <td class="schedule-readings">
-            
-          </td>
-          
-          <td> </td>
-        </tr>
-      
-        
         
         
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-08">
           <td class="schedule-week"> 
             
               10
@@ -1164,24 +1822,42 @@
               Mon, Mar 8
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">No lab (spring recess) </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              <em>No lab (spring recess)</em>
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-09">
           <td class="schedule-week"> 
             
             
@@ -1191,42 +1867,42 @@
               Tue, Mar 9
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-              
-              
-              
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
-              
-            
-
           </td>
-          <td class="schedule-title">No lecture (spring recess) </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              <em>No lecture (spring recess)</em>
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-11">
           <td class="schedule-week"> 
             
             
@@ -1236,42 +1912,42 @@
               Thu, Mar 11
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-              
-              
-              
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
-              
-            
-
           </td>
-          <td class="schedule-title">No lecture (spring recess) </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              <em>No lecture (spring recess)</em>
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-15">
           <td class="schedule-week"> 
             
               11
@@ -1283,24 +1959,43 @@
               Mon, Mar 15
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 8
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-16">
           <td class="schedule-week"> 
             
             
@@ -1310,42 +2005,70 @@
               Tue, Mar 16
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Shiny </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Shiny: reactive grade reports
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-18">
           <td class="schedule-week"> 
             
             
@@ -1355,42 +2078,70 @@
               Thu, Mar 18
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">bslib, dynamic UIs, and publishing </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Shiny and bslib: dynamic inputs and grade weights
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-22">
           <td class="schedule-week"> 
             
               12
@@ -1402,24 +2153,43 @@
               Mon, Mar 22
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 9
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-23">
           <td class="schedule-week"> 
             
             
@@ -1429,42 +2199,73 @@
               Tue, Mar 23
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Databases & dplyr </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Gradebook queries with DuckDB, SQL, and dbplyr
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
+          
+          
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-25">
           <td class="schedule-week"> 
             
             
@@ -1474,42 +2275,42 @@
               Thu, Mar 25
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-              
-              
-              
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
-              
-            
-
           </td>
-          <td class="schedule-title">DuckDB & SQL </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              <strong>Exam 2 · during lecture</strong>
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-29">
           <td class="schedule-week"> 
             
               13
@@ -1521,24 +2322,43 @@
               Mon, Mar 29
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 10
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-03-30">
           <td class="schedule-week"> 
             
             
@@ -1548,42 +2368,70 @@
               Tue, Mar 30
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Tidy Models </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Tidymodels: preprocessing and baseline models
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-01">
           <td class="schedule-week"> 
             
             
@@ -1593,69 +2441,70 @@
               Thu, Apr 1
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Tidy Models (cont.) </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Tidymodels: resampling and model evaluation
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
-
-        <tr class="schedule-other">
-          <td class="schedule-week"> 
-            
-            
-          </td>
-          <td class="schedule-date">
-            
-              Sat, Apr 3
-            
-          </td>
-          <td class="schedule-slides">
-            
-            
-
-          </td>
-          <td class="schedule-title">Duke optional make-up day (no course meeting scheduled) </td>
-          <td class="schedule-readings">
-            
-          </td>
-          
-          <td> </td>
-        </tr>
-      
-        
         
         
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-05">
           <td class="schedule-week"> 
             
               14
@@ -1667,24 +2516,43 @@
               Mon, Apr 5
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 11
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-06">
           <td class="schedule-week"> 
             
             
@@ -1694,42 +2562,70 @@
               Tue, Apr 6
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Optimization </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Loss functions and numerical optimization
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-08">
           <td class="schedule-week"> 
             
             
@@ -1739,69 +2635,70 @@
               Thu, Apr 8
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Optimization (cont.) </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Model fitting with optim()
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
-
-        <tr class="schedule-other">
-          <td class="schedule-week"> 
-            
-            
-          </td>
-          <td class="schedule-date">
-            
-              Sat, Apr 10
-            
-          </td>
-          <td class="schedule-slides">
-            
-            
-
-          </td>
-          <td class="schedule-title">Duke optional make-up day (no course meeting scheduled) </td>
-          <td class="schedule-readings">
-            
-          </td>
-          
-          <td> </td>
-        </tr>
-      
-        
         
         
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-12">
           <td class="schedule-week"> 
             
               15
@@ -1813,24 +2710,43 @@
               Mon, Apr 12
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 12
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-13">
           <td class="schedule-week"> 
             
             
@@ -1840,42 +2756,70 @@
               Tue, Apr 13
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Gradient Descent </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Gradient descent and convergence
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-15">
           <td class="schedule-week"> 
             
             
@@ -1885,42 +2829,70 @@
               Thu, Apr 15
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title">Neural Networks with torch & luz </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Neural networks with torch & luz (extension)
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-19">
           <td class="schedule-week"> 
             
               16
@@ -1932,24 +2904,43 @@
               Mon, Apr 19
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
-
           </td>
-          <td class="schedule-title">Lab </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              
+              Lab 13
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
         </tr>
       
         
         
         
+        
+        
 
-        <tr class="schedule-other">
+        <tr class="schedule-other" data-date="2027-04-20">
           <td class="schedule-week"> 
             
             
@@ -1959,46 +2950,124 @@
               Tue, Apr 20
             
           </td>
-          <td class="schedule-slides">
+          
+          <td class="schedule-slide">
             
-            
               
               
               
-              
-              
-                <i class="far fa-file fa-fw inactive"></i>
+                
               
 
               
-                <i class="far fa-file-pdf fa-fw inactive"></i>
-              
-
-              
-                <i class="far fa-file-code fa-fw inactive"></i>
-              
-              
+                <i class="far fa-file fa-fw inactive" aria-hidden="true"></i>
               
             
-
           </td>
-          <td class="schedule-title"> </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+                
+              
+
+              
+                <i class="far fa-file-pdf fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+              
+              
+              
+
+              
+                <i class="far fa-file-code fa-fw inactive" aria-hidden="true"></i>
+              
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              Model fitting and optimization review
+            
+          </td>
           <td class="schedule-readings">
             
           </td>
           
-          <td> </td>
+        </tr>
+      
+        
+        
+        
+        
+        
+          
+          
+        
+
+        <tr class="schedule-other" data-date="2027-04-30">
+          <td class="schedule-week"> 
+            
+              17
+            
+            
+          </td>
+          <td class="schedule-date">
+            
+              Fri, Apr 30
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          <td class="schedule-slide">
+            
+          </td>
+          
+          
+          <td class="schedule-homework-cell">
+            
+          </td>
+          
+          <td class="schedule-title">
+            
+              <strong>Exam 3 · 2–5 p.m. (final exam slot)</strong>
+            
+          </td>
+          <td class="schedule-readings">
+            
+          </td>
+          
         </tr>
       
     </tbody>
   </table>
+  
+  <script defer src="js/schedule-homework.js"></script>
+  
 </div>
 
           </section>
         
           <section class="syllabus", id="syllabus">
           <h2>Syllabus</h2>
-<p>STA 323L · 1 credit · <a href="https://stat.duke.edu/courses/statistical-computing-1">Duke course catalog</a></p>
 
 <h4>Instructor</h4>
 
@@ -2042,9 +3111,92 @@ for university-wide dates.</p>
 
 <p>You will be assigned larger programming tasks throughout the semester (roughly every two weeks). These assignments will be completed either in a team or individually. </p>
 
+
+<table class="homework-table">
+  <caption>Tentative schedule:</caption>
+  <thead>
+    <tr>
+      <th scope="col">Homework</th>
+      <th scope="col">Assignment</th>
+      <th scope="col">Out</th>
+      <th scope="col">Due</th>
+      <th scope="col">Labs</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr>
+      <th scope="row">HW1</th>
+      <td>FizzBuzz and S3</td>
+      <td><time datetime="2027-01-11">Mon, Jan 11</time></td>
+      <td><time datetime="2027-01-25">Mon, Jan 25</time></td>
+      <td>1, 2</td>
+    </tr>
+    
+    <tr>
+      <th scope="row">HW2</th>
+      <td>Package and test HW1</td>
+      <td><time datetime="2027-01-26">Tue, Jan 26</time></td>
+      <td><time datetime="2027-02-04">Thu, Feb 4</time></td>
+      <td>3</td>
+    </tr>
+    
+    <tr>
+      <th scope="row">HW3</th>
+      <td>Tidy data and visualization</td>
+      <td><time datetime="2027-02-05">Fri, Feb 5</time></td>
+      <td><time datetime="2027-02-22">Mon, Feb 22</time></td>
+      <td>4, 5, 6</td>
+    </tr>
+    
+    <tr>
+      <th scope="row">HW4</th>
+      <td>Denny’s and La Quinta</td>
+      <td><time datetime="2027-02-23">Tue, Feb 23</time></td>
+      <td><time datetime="2027-03-18">Thu, Mar 18</time></td>
+      <td>7, 8</td>
+    </tr>
+    
+    <tr>
+      <th scope="row">HW5</th>
+      <td>Shiny gradebook</td>
+      <td><time datetime="2027-03-19">Fri, Mar 19</time></td>
+      <td><time datetime="2027-04-02">Fri, Apr 2</time></td>
+      <td>9, 10</td>
+    </tr>
+    
+    <tr>
+      <th scope="row">HW6</th>
+      <td>Model fitting and optimization</td>
+      <td><time datetime="2027-04-05">Mon, Apr 5</time></td>
+      <td><time datetime="2027-04-20">Tue, Apr 20</time></td>
+      <td>11, 12</td>
+    </tr>
+    
+  </tbody>
+</table>
+
+
+
+
+<p>Homework is due at 11:59 p.m. on the listed date.</p>
+
+
 <p>Students are expected to make use of the course repositories on GitHub as their central collaborative platform. Commits to this repository will be used as a metric (one of several) of each team member's relative contribution for each homework.</p>
 
-<p>You will complete two individual midterms with short programming tasks based on course material. We’ll share the format and dates in advance. You must attempt both midterms to pass the course.</p>
+<p>You will complete three individual exams with short programming tasks based on course material. You must attempt all three exams to pass the course.</p>
+
+
+<ul>
+  
+  <li>Exam 1 on <time datetime="2027-02-11">Thursday, February 11</time>, during lecture<br>R fundamentals, S3, packages, testing, and core data manipulation</li>
+  
+  <li>Exam 2 on <time datetime="2027-03-25">Thursday, March 25</time>, during lecture<br>Visualization, text processing, web scraping, APIs, reproducibility, and performance</li>
+  
+  <li>Exam 3 on <time datetime="2027-04-30">Friday, April 30</time>, 2–5 p.m. (final exam slot)<br>Shiny, databases, modeling, and optimization</li>
+  
+</ul>
+
 
 
 <h4>Quizzes</h4>
@@ -2056,11 +3208,6 @@ These quizzes will be completed individually in lecture using pen and paper and 
 be some weeks with two quizzes. Quiz grades will be partially based on attendance (turning in the quiz) and partially based on correctness. 
 Your 3-5 lowest quiz grades will be dropped when calculating your final course grade. This policy is meant to cover any quizzes you might miss for any 
 excused or unexcused absences from lecture.</p>
-
-
-<h4>Final Project:</h4>
-
-<p>You will form your own team of 1-5 students and will be responsible for the completion of an open ended final project for this course, the goal of which is to tackle an "interesting" problem using the tools and techniques covered in this class. Additional details on the project will be provided as the course progresses. You must complete a final project in order to pass this course.</p>
 
 
 <h4>Teams:</h4>
@@ -2111,25 +3258,19 @@ excused or unexcused absences from lecture.</p>
     <tr>
         <td>Homework</td>
         <td>Team or individual</td>
-        <td>30%</td>
+        <td>20%</td>
     </tr>
 
     <tr>
         <td>Midterms</td>
         <td>Individual</td>
-        <td>40%</td>
-    </tr>
-
-    <tr>
-        <td>Final project</td>
-        <td>Groups of 1–5</td>
-        <td>10%</td>
+        <td>65%</td>
     </tr>
 
     <tr>
         <td>Quizzes</td>
         <td>Individual</td>
-        <td>20%</td>
+        <td>15%</td>
     </tr>
 
 </tbody>

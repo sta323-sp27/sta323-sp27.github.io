@@ -1,0 +1,300 @@
+/*-- scss:defaults --*/
+
+// fonts
+//@import 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible&display=swap';
+
+//$font-family-sans-serif: "Atkinson Hyperlegible", sans-serif;
+$presentation-heading-color: #325b74; /* Pantone Midnight - Fall 2022 */
+$presentation-title-slide-text-align: "left";
+$link-color: #325b74;
+$code-block-font-size: 0.9em;
+
+/*-- scss:rules --*/
+
+:root {
+  --r-main-font-size: 30px;
+}
+
+details>summary {
+  font-size: 0.75em;
+}
+
+#title-slide .subtitle {
+  color: #325b74;
+  font-weight: bold
+}
+
+#title-slide .author {
+  text-align: right;
+}
+
+#title-slide .institute {
+  text-align: right;
+}
+
+.center {
+  text-align: center;
+}
+
+.super-giant {
+  font-size: 5em;
+}
+
+.mgiant {
+  font-size: 3em;
+}
+
+.msgiant {
+  font-size: 2.5em;
+}
+
+
+.giant {
+  font-size: 2em;
+}
+
+.xlarge {
+  font-size: 1.5em;
+}
+
+.large {
+  font-size: 1.2em;
+}
+
+.medium {
+  font-size: 0.9em;
+}
+
+.msmall {
+  font-size: 0.825em;
+}
+
+
+.small {
+  font-size: 0.75em;
+}
+
+.xsmall {
+  font-size: 0.66em;
+}
+
+.mxsmall {
+  font-size: 0.575em;
+}
+
+.xxsmall {
+  font-size: 0.5em;
+}
+
+.reveal code {
+  font-size: 0.8em;
+}
+
+.reveal .cell {
+  margin-bottom: 15px;
+}
+
+.reveal table td {
+  border-bottom: 0;
+  padding-top: 2px;
+  padding-bottom: 2px
+}
+
+blockquote > p {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+blockquote {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.reveal pre.sourceCode code {
+  max-height: 600px;
+}
+
+.reveal div.sourceCode {
+  margin-bottom: 0.33em !important;
+}
+
+.quarto-title-authors {
+  justify-content: center;
+}
+
+blockquote > p {
+  margin-bottom: 0.5em !important;
+}
+
+
+.reveal pre code {
+  text-wrap-mode: nowrap !important;
+  max-height: 520px !important;
+}
+
+.reveal .wrap-output .cell-output pre code,
+.reveal .wrap-code pre code {
+  text-wrap-mode: wrap !important;
+  white-space-collapse: preserve;
+  overflow-wrap: anywhere;
+}
+
+.reveal section.center-image img {
+  width: 45% !important;
+  height: auto !important;
+}
+
+.extra-pb {
+  margin-bottom: 0.5em;
+}
+
+// div.sourceCode above sets its own !important bottom margin, so this needs
+// the extra class to win and sit flush on the code block below.
+.reveal div.code-file.sourceCode {
+  background-color: #ECECEC;
+  margin-bottom: 0 !important;
+}
+
+.reveal .code-file p {
+  margin-top: 2px;
+  margin-bottom: 2px;
+  margin-left: 0.8em;
+}
+
+.panel-tabset li {
+  font-size: 0.66em;
+}
+
+
+// Language indicators for code chunks - tint, left bar, and corner badge
+// so R, Python, and shell code are distinguishable at a glance
+
+$lang-r: #276dc3;
+$lang-r-bg: #eef3fb;
+$lang-py: #ffd43b;
+$lang-py-bg: #fdf8e3;
+$lang-py-text: #2b5b84;
+$lang-sh: #6c757d;
+$lang-sh-bg: #f1f1f1;
+$lang-sql: #8e44ad;
+$lang-sql-bg: #f6effa;
+$lang-duckdb: #ff6900;   // DuckDB Hot Orange, see duckdb.org/design/manual
+$lang-duckdb-bg: #fff4ec;
+$lang-md: #343a40;
+$lang-md-bg: #f4f5f6;
+
+.reveal div.sourceCode {
+  position: relative;
+  border-left: 5px solid transparent;
+}
+
+.reveal div.sourceCode::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 1;
+  font-family: $font-family-sans-serif;
+  font-size: 0.55em;
+  font-weight: 600;
+  line-height: 1.6;
+  padding: 0 0.6em;
+  border-radius: 0 0 0 4px;
+  user-select: none;
+  pointer-events: none;
+}
+
+.reveal div.sourceCode:has(> pre.sourceCode.r) {
+  border-left-color: $lang-r;
+  background-color: $lang-r-bg;
+  &::before { content: "R"; background: $lang-r; color: white; }
+}
+
+.reveal div.sourceCode:has(> pre.sourceCode.python) {
+  border-left-color: $lang-py;
+  background-color: $lang-py-bg;
+  &::before { content: "py"; background: $lang-py; color: $lang-py-text; }
+}
+
+.reveal div.sourceCode:has(> pre.sourceCode.bash) {
+  border-left-color: $lang-sh;
+  background-color: $lang-sh-bg;
+  &::before { content: "bash"; background: $lang-sh; color: white; }
+}
+
+.reveal div.sourceCode:has(> pre.sourceCode.sql) {
+  border-left-color: $lang-sql;
+  background-color: $lang-sql-bg;
+  &::before { content: "SQL"; background: $lang-sql; color: white; }
+}
+
+.reveal div.sourceCode:has(> pre.sourceCode.duckdb-cli) {
+  border-left-color: $lang-duckdb;
+  background-color: $lang-duckdb-bg;
+  &::before { content: "DuckDB"; background: $lang-duckdb; color: white; }
+}
+
+.reveal div.sourceCode:has(> pre.sourceCode.md) {
+  border-left-color: $lang-md;
+  background-color: $lang-md-bg;
+  &::before { content: "md"; background: $lang-md; color: white; }
+}
+
+// A .code-file label takes the strip color of the code block that follows it.
+// The facing borders and rounded corners are dropped so the strip is unbroken.
+.reveal div.code-file {
+  border-bottom: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+
+  + div div.sourceCode {
+    border-top: 0;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+  }
+
+  &:has(+ div pre.sourceCode.r) { border-left-color: $lang-r; }
+  &:has(+ div pre.sourceCode.python) { border-left-color: $lang-py; }
+  &:has(+ div pre.sourceCode.bash) { border-left-color: $lang-sh; }
+  &:has(+ div pre.sourceCode.sql) { border-left-color: $lang-sql; }
+  &:has(+ div pre.sourceCode.duckdb-cli) { border-left-color: $lang-duckdb; }
+  &:has(+ div pre.sourceCode.md) { border-left-color: $lang-md; }
+}
+
+// Quarto draws the copy icon in the badge's corner when a code block is
+// hovered, so the badge steps aside and the icon takes its place.
+.reveal div.code-copy-outer-scaffold:hover div.sourceCode::before {
+  opacity: 0;
+}
+
+// Shell prompts, drawn with pseudo-elements so they are not copied with the
+// code. DuckDB prompts come from duckknit's prompt chunk option. The prompt
+// box is a fixed two characters wide so continuation lines align with the
+// first line's text.
+.reveal pre.sourceCode.bash.shell > code > span > a::after {
+  content: ">";
+  display: inline-block;
+  width: 2ch;
+  color: #aaaaaa;
+}
+
+// The highlight theme colors Makefile targets (dv) and prerequisites (dt) alike
+.reveal pre.sourceCode.makefile code span.dt {
+  color: #4758ab;
+}
+
+
+// Bootstrap utility classes, see _bootstrap-utilities.scss
+@import "bootstrap-utilities";
+
+// Narrower code column for `output-location: column` chunks, leaving more
+// room for the output. Use on the div wrapping the chunk, e.g. {.mxsmall .code-narrow}
+.code-narrow .column-output-location > .column:first-child {
+  flex: 0 0 36%;
+  width: 36%;
+}
+
+.code-narrow .column-output-location > .column:last-child {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+}

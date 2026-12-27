@@ -3,7 +3,7 @@ title: "Statistical Computing"
 author: "Colin Rundel"
 copyright: "&copy; 2027. All rights reserved."
 ignoreFiles: ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$"]
-publishDir: "docs"
+publishDir: "public"
 
 menu:
   main:

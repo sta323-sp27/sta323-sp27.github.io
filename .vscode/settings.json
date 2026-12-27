@@ -5,9 +5,9 @@
     "quarto.cells.useReticulate": false,
     "positron.reticulate.enabled": true,
     "files.exclude": {
-        "docs/**": true
+        "public/**": true
     },
     "files.readonlyExclude": {
-        "docs/**": true
+        "public/**": true
     }
 }

@@ -92,8 +92,9 @@ sections:
       You will complete one individual exam with short programming tasks based on
       course material. You must attempt the exam to pass the course.
     exam_policy: >-
-      You will complete {exam_count} individual exams with short programming tasks based
-      on course material. You must attempt all {exam_count} exams to pass the course.
+      The course includes {exam_count} individual exams with short programming tasks
+      based on course material. See **Excused Absences** for the exam requirements
+      for passing the course.
 
   - title: Quizzes
     text: |-
@@ -104,8 +105,7 @@ sections:
 
       I plan to drop your {quiz_drops} lowest quiz scores. If I give more than {quiz_count}
       quizzes, I’ll drop additional scores so that roughly {quiz_drop_rate} of all quiz
-      scores are dropped. These drops cover quizzes missed because of excused or
-      unexcused absences.
+      scores are dropped.
 
   - title: "Teams:"
     text: >-
@@ -182,6 +182,7 @@ sections:
       your accommodations in this course.
 
   - title: "Excused Absences:"
+    kind: absences
     undergraduate: |-
       If you need to miss class, please contact me and follow
       [Trinity’s attendance guidelines][missed_work].
@@ -197,6 +198,17 @@ sections:
       If you need to miss class, please contact me.
 
       If you experience a personal emergency or bereavement, contact your director of graduate studies.
+    quiz_policy: >-
+      **Quizzes.** There are no makeup quizzes. The quiz drop policy covers
+      missed quizzes, whether your absence is excused or unexcused.
+    three_exam_policy: |-
+      **Exams.** To pass the course, you must take **at least one of the first
+      two exams**. You must also take **Exam 3**, even if your other scores
+      would otherwise give you a passing grade.
+
+      If you miss Exam 1 or Exam 2 and your academic dean excuses the absence,
+      I will use the average of your percentage scores on the other two exams
+      as your score for the missed exam.
 
   - title: "Assessment:"
     kind: assessment

@@ -18,6 +18,7 @@ values:
   quiz_frequency: "1 per week"
   quiz_drops: 3
   quiz_drop_rate: "30%"
+  regrade_window: "one week"
   team_size: "3 or 4"
 
 # Sections appear in this order. Use Markdown in text and after.
@@ -46,6 +47,10 @@ sections:
     kind: contact
     office_hours: Office hours
     hours_placeholder: TBD
+    after: >-
+      Office hours are an opportunity to ask questions about course material,
+      get help debugging code, or discuss anything related to the course.
+      You do not need to have a specific question to attend.
 
   - title: Class meetings
     kind: meetings
@@ -56,7 +61,7 @@ sections:
       [Duke academic calendar][academic_calendar] for university-wide dates.
 
   - title: "Lectures & Lab:"
-    text: >-
+    text: |-
       The goal of both the lectures and the labs is for them to be as interactive as possible.
       My role as instructor is to introduce you new tools and techniques, but it is up to you
       to take them and make use of them. Programming is a skill that is best learned by doing,
@@ -64,6 +69,11 @@ sections:
       throughout each lecture / lab. Attendance will not be taken during class but you are
       expected to attend all lecture and lab sessions and meaningfully contribute to in-class
       exercises and homework assignments.
+
+      Please get my permission before recording a lecture or lab. If recording is
+      part of an approved accommodation, you do not need separate permission.
+      Recordings are for personal study only. You may not share them or post them
+      online without my explicit permission.
 
   - title: "Homework and Exams:"
     kind: coursework
@@ -89,7 +99,7 @@ sections:
     text: |-
       I plan to give about {quiz_count} short, unannounced quizzes on lecture material,
       usually {quiz_frequency}, though some weeks may have two. You will complete them
-      individually in lecture using pen and paper, without notes or other reference
+      individually during lecture or lab using pen and paper, without notes or other reference
       materials. You earn credit both for turning in the quiz and for correct answers.
 
       I plan to drop your {quiz_drops} lowest quiz scores. If I give more than {quiz_count}
@@ -107,7 +117,10 @@ sections:
       result in a penalty to your mark relative to the team's overall mark.
 
   - title: "Course Announcements:"
-    text: Check Canvas and your Duke email regularly for course announcements.
+    text: >-
+      Check Canvas and your Duke email regularly for course announcements.
+      Any changes to the course schedule due to inclement weather or other
+      disruptions will be communicated through Canvas.
 
   - title: "Academic integrity:"
     text: |-
@@ -123,15 +136,19 @@ sections:
 
       Review [Duke’s academic integrity guidance][academic_integrity].
 
-      A note on sharing / reusing code - I am well aware that a huge volume of code is
-      available on the web to solve any number of problems. Unless I explicitly tell you not
-      to use something the course's policy is that you may make use of any online resources
-      (e.g. StackOverflow) but you must explicitly cite where you obtained any code you
-      directly use (or use as inspiration). Any recycled code that is discovered and is not
-      explicitly cited will be treated as plagiarism. The one exception to this rule is that
-      you may not directly share code with another team in this class, you are welcome to
-      discuss the problems together and ask for advice, but you may not send or make use of
-      code from another team.
+      **Sharing and reusing code**
+
+      You may discuss homework problems and programming techniques with other teams
+      in this class, but you may not share code with them or use their code.
+
+      You may use online resources, including examples and solutions to similar
+      problems.
+
+      Cite the source of any code you use directly, adapt, or draw inspiration
+      from. Uncredited use of external code will be treated as plagiarism.
+
+      These permissions apply only to homework. You must complete exams and quizzes
+      individually and follow the instructions for each.
 
   - title: Generative AI
     text: |-
@@ -143,23 +160,58 @@ sections:
       Every team member is responsible for all submitted code and must be able to
       explain how it works.
 
+      You are responsible for everything an AI agent does when you run it on a
+      departmental machine, including commands it executes and files it modifies
+      or deletes, even if you did not explicitly instruct it to take those actions.
+
+      Follow Duke’s provisional [AI Stewardship and Acceptable Use Policy][ai_acceptable_use].
+
       You may not use generative AI tools during exams or quizzes.
+
+  - title: Academic Accommodations
+    undergraduate: >-
+      If you need academic accommodations, please contact Duke’s
+      [Student Disability Access Office (SDAO)][sdao]. If you already have approved
+      accommodations, submit a semester renewal request through [Accommodate][accommodate]
+      so that I receive your accommodation letter.
+    graduate: >-
+      If you need academic accommodations, please contact Duke’s
+      [Student Disability Access Office (SDAO)][sdao].
+    after: >-
+      Please contact me as early as possible so we can discuss how to implement
+      your accommodations in this course.
 
   - title: "Excused Absences:"
     undergraduate: |-
-      Follow [Trinity’s class attendance and missed work guidance][missed_work] and
-      contact the instructor to arrange how to make up missed work.
+      If you need to miss class, please contact me and follow
+      [Trinity’s attendance guidelines][missed_work].
+
+      If you expect to miss class for a religious observance, please contact me
+      at the beginning of the semester. Submit the [religious observance notification
+      form][religious_observance] at least one week before the holiday.
+      For a conflict during the final exam period, contact your academic dean
+      well in advance of the exam.
 
       If you experience a personal emergency or bereavement, contact your academic dean.
     graduate: |-
-      Contact the instructor to arrange how to make up missed work.
+      If you need to miss class, please contact me.
 
       If you experience a personal emergency or bereavement, contact your director of graduate studies.
 
   - title: "Assessment:"
     kind: assessment
     columns: [Assignment, Format, Weight]
-    after: >-
+    after: |-
       The exact ranges for letter grades will be curved and cutoffs will be determined at the
       end of the semester. The more evidence there is that the class has mastered the
       material, the more generous the curve will be.
+
+      **Regrade Requests**
+
+      If you believe a homework assignment, quiz, or exam was graded incorrectly,
+      please email me within {regrade_window} of receiving your grade. Identify the
+      question or grading criterion and explain why you believe your work merits
+      additional credit.
+
+      I may reevaluate the entire submission. Your grade may increase, decrease,
+      or stay the same. I make all final grading decisions.

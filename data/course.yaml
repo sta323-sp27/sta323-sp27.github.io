@@ -1,0 +1,30 @@
+semester: "Spring 2027"
+code: "STA 323L"
+credits: "1 credit"
+links:
+  catalog: https://stat.duke.edu/courses/statistical-computing-1
+  dukehub: https://dukehub.duke.edu/
+  academic_calendar: https://registrar.duke.edu/2026-2027-academic-calendar/
+  academic_integrity: https://dukecommunitystandard.students.duke.edu/policies/
+  missed_work: https://trinity.duke.edu/undergraduate/academic-policies/class-attendance-and-missed-work
+
+contact:
+  - name: Dr. Colin Rundel
+    email: colin.rundel@duke.edu
+    hours_note: TBD
+
+classroom:
+  lecture:
+    section: "001"
+    location: Old Chemistry 116
+    days: Tuesdays and Thursdays
+    time: 1:25–2:40 p.m.
+  labs:
+    - section: "01L"
+      location: Perkins LINK 087 (Classroom 3)
+      days: Mondays
+      time: 11:45 a.m.–1:00 p.m.
+    - section: "02L"
+      location: Perkins LINK 087 (Classroom 3)
+      days: Mondays
+      time: 1:25–2:40 p.m.

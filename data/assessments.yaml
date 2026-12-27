@@ -1,0 +1,61 @@
+homework_due_time: "11:59 p.m."
+homework:
+  - id: "HW1"
+    track: 1
+    color: "#012169"
+    exam: 1
+    labs: [1, 2]
+    release: "2027-01-11"
+    due: "2027-01-25"
+  - id: "HW2"
+    track: 2
+    color: "#0577B1"
+    exam: 1
+    labs: [3, 4]
+    release: "2027-01-26"
+    due: "2027-02-08"
+  - id: "HW3"
+    track: 3
+    color: "#C84E00"
+    exam: 2
+    labs: [5, 6]
+    release: "2027-02-11"
+    due: "2027-02-22"
+  - id: "HW4"
+    track: 4
+    color: "#E89923"
+    exam: 2
+    labs: [7, 8, 9]
+    release: "2027-02-23"
+    due: "2027-03-22"
+  - id: "HW5"
+    track: 2
+    color: "#1D6363"
+    exam: 3
+    labs: [10, 11]
+    release: "2027-03-25"
+    due: "2027-04-05"
+  - id: "HW6"
+    track: 1
+    color: "#339898"
+    exam: 3
+    labs: [12, 13]
+    release: "2027-04-06"
+    due: "2027-04-19"
+
+exams:
+  - name: "Exam 1"
+    weight: 17.5
+    topics: "R fundamentals, S3, packages, and testing"
+    date: "2027-02-09"
+    when: "during lecture"
+  - name: "Exam 2"
+    weight: 17.5
+    topics: "Data manipulation, visualization, text processing, web scraping, APIs, reproducibility, and performance"
+    date: "2027-03-23"
+    when: "during lecture"
+  - name: "Exam 3"
+    weight: 30
+    topics: "Shiny, databases, modeling, and optimization"
+    date: "2027-04-30"
+    when: "2–5 p.m. (final exam slot)"

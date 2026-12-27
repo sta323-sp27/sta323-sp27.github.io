@@ -4,121 +4,44 @@ author: "Colin Rundel"
 copyright: "&copy; 2027. All rights reserved."
 ignoreFiles: ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$"]
 publishDir: "public"
+disableKinds: [taxonomy, term, RSS]
 
 menu:
   main:
+  - name: Schedule
+    params:
+      icon: calendar
+    weight: 1
+    identifier: schedule
+    url: "#schedule"
   - name: Syllabus
-    pre: <i class='fa fa-file-text-o fa-fw'></i>
+    params:
+      icon: document
     weight: 2
     identifier: syllabus
     url: "#syllabus"
   - name: Canvas
-    pre: <i class="fas fa-chalkboard-teacher"></i>
+    params:
+      icon: classroom
     weight: 3
     url: https://canvas.duke.edu/
   - name: GitHub
-    pre: <i class='fa fa-github fa-fw'></i>
+    params:
+      icon: branch
     weight: 6
     url: https://github.com/sta323-sp27
   - name: RStudio
-    pre: <i class='fab fa-r-project fa-fw'></i>
+    params:
+      icon: code
     weight: 7
     url: https://rstudio.stat.duke.edu
 
 params:
-  subtitle: "(Spring 2027)"
-  course: "STA 323L"
-  credits: "1 credit"
-  links:
-    catalog: https://stat.duke.edu/courses/statistical-computing-1
-    dukehub: https://dukehub.duke.edu/
-    academic_calendar: https://registrar.duke.edu/2026-2027-academic-calendar/
-    academic_integrity: https://dukecommunitystandard.students.duke.edu/policies/
-    missed_work: https://trinity.duke.edu/undergraduate/academic-policies/class-attendance-and-missed-work
-    missed_work_label: "Trinity’s class attendance and missed work guidance"
-  highlightjs: androidstudio
-  highlightjs_extra_languages:
-    - yaml
-  dateFormat: '02 Jan 2006, 15:04'
   sections:
     - schedule
     - syllabus
     - textbooks
     - about
-  contact:
-    - name: Dr. Colin Rundel
-      email: colin.rundel@duke.edu
-      hours_note: TBD
-  assignments:
-    - name: Homework
-      type: Team or individual
-      value: 20%
-    - name: Midterms
-      type: Individual
-      value: 65%
-    - name: Quizzes
-      type: Individual
-      value: 15%
-  homework_due_time: "11:59 p.m."
-  homework:
-    - id: "HW1"
-      name: "FizzBuzz and S3"
-      labs: [1, 2]
-      release: "2027-01-11"
-      due: "2027-01-25"
-    - id: "HW2"
-      name: "Package and test HW1"
-      labs: [3]
-      release: "2027-01-26"
-      due: "2027-02-04"
-    - id: "HW3"
-      name: "Tidy data and visualization"
-      labs: [4, 5, 6]
-      release: "2027-02-05"
-      due: "2027-02-22"
-    - id: "HW4"
-      name: "Denny’s and La Quinta"
-      labs: [7, 8]
-      release: "2027-02-23"
-      due: "2027-03-18"
-    - id: "HW5"
-      name: "Shiny gradebook"
-      labs: [9, 10]
-      release: "2027-03-19"
-      due: "2027-04-02"
-    - id: "HW6"
-      name: "Model fitting and optimization"
-      labs: [11, 12]
-      release: "2027-04-05"
-      due: "2027-04-20"
-  exams:
-    - name: "Exam 1"
-      topics: "R fundamentals, S3, packages, testing, and core data manipulation"
-      date: "2027-02-11"
-      when: "during lecture"
-    - name: "Exam 2"
-      topics: "Visualization, text processing, web scraping, APIs, reproducibility, and performance"
-      date: "2027-03-25"
-      when: "during lecture"
-    - name: "Exam 3"
-      topics: "Shiny, databases, modeling, and optimization"
-      date: "2027-04-30"
-      when: "2–5 p.m. (final exam slot)"
-  classroom:
-    lecture:
-      section: "001"
-      location: Old Chemistry 116
-      days: Tuesdays and Thursdays
-      time: 1:25–2:40 p.m.
-    labs:
-      - section: "01L"
-        location: Perkins LINK 087 (Classroom 3)
-        days: Mondays
-        time: 11:45 a.m.–1:00 p.m.
-      - section: "02L"
-        location: Perkins LINK 087 (Classroom 3)
-        days: Mondays
-        time: 1:25–2:40 p.m.
 
 module:
   mounts:
@@ -126,3 +49,5 @@ module:
     target: static
     files:
     - '! /slides/prev/**'
+    - '! /slides/*.Rproj'
+    - '! **/.DS_Store'

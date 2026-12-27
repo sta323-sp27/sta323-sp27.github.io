@@ -1,0 +1,12 @@
+title: Textbooks
+intro: >-
+  There are no required textbooks for this course, the following textbooks are
+  recommended for supplementary and reference purposes.
+
+items:
+  - title: Advanced R (2nd ed.)
+    url: https://adv-r.hadley.nz/
+    description: Wickham - Chapman and Hall/CRC, 2019 (978-0815384571)
+  - title: R for Data Science (2nd ed.)
+    url: https://r4ds.hadley.nz/
+    description: Wickham, Çetinkaya-Rundel, Grolemund - O'Reilly, 2023 (978-1492097402)

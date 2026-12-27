@@ -19,10 +19,12 @@ schedule:
 - week: 2
   day: 2
   lecture: "Types in R"
+  homework: [HW1]
 
 - week: 2
   day: 4
   lecture: "Vectorization & Control Flow"
+  homework: [HW1]
 
 - week: 3
   day: 1
@@ -32,10 +34,12 @@ schedule:
 - week: 3
   day: 2
   lecture: "Lists, Attributes, & S3"
+  homework: [HW1]
 
 - week: 3
   day: 4
   lecture: "Subsetting"
+  homework: [HW1]
 
 - week: 4
   day: 1
@@ -45,10 +49,12 @@ schedule:
 - week: 4
   day: 2
   lecture: "R Packages"
+  homework: [HW2]
 
 - week: 4
   day: 4
   lecture: "Testing with testthat"
+  homework: [HW2]
 
 - week: 5
   day: 1
@@ -58,23 +64,22 @@ schedule:
 - week: 5
   day: 2
   lecture: "Reshaping, joining, and summarizing data with dplyr & tidyr"
+  homework: [HW3]
 
 - week: 5
   day: 4
   lecture: "Tidying nested data with purrr"
+  homework: [HW3]
 
 - week: 6
   day: 1
   lab: true
-  topic: "Reshaping and nested data"
-
-- week: 6
-  day: 2
-  lecture: "Visualization design with ggplot2"
+  topic: "Exam 1 review"
 
 - week: 6
   day: 4
-  exam: 1
+  lecture: "Visualization design with ggplot2"
+  homework: [HW3]
 
 - week: 7
   day: 1
@@ -84,10 +89,12 @@ schedule:
 - week: 7
   day: 2
   lecture: "Text processing with regular expressions"
+  homework: [HW4]
 
 - week: 7
   day: 4
   lecture: "Web scraping and HTML parsing"
+  homework: [HW4]
 
 - week: 8
   day: 1
@@ -97,10 +104,12 @@ schedule:
 - week: 8
   day: 2
   lecture: "Web APIs, JSON, and caching downloads"
+  homework: [HW4]
 
 - week: 8
   day: 4
   lecture: "Reproducible scraping pipelines with make"
+  homework: [HW4]
 
 - week: 9
   day: 1
@@ -110,10 +119,12 @@ schedule:
 - week: 9
   day: 2
   lecture: "Denny’s and La Quinta: caching and parsing location pages"
+  homework: [HW4]
 
 - week: 9
   day: 4
   lecture: "Nearest-location analysis, profiling, and parallelization"
+  homework: [HW4]
 
 - week: 10
   day: 1
@@ -138,23 +149,22 @@ schedule:
 - week: 11
   day: 2
   lecture: "Shiny: reactive grade reports"
+  homework: [HW5]
 
 - week: 11
   day: 4
   lecture: "Shiny and bslib: dynamic inputs and grade weights"
+  homework: [HW5]
 
 - week: 12
   day: 1
   lab: true
-  topic: "Shiny interfaces and reactivity"
-
-- week: 12
-  day: 2
-  lecture: "Gradebook queries with DuckDB, SQL, and dbplyr"
+  topic: "Exam 2 review"
 
 - week: 12
   day: 4
-  exam: 2
+  lecture: "Gradebook queries with DuckDB, SQL, and dbplyr"
+  homework: [HW5]
 
 - week: 13
   day: 1
@@ -164,23 +174,27 @@ schedule:
 - week: 13
   day: 2
   lecture: "Tidymodels: preprocessing and baseline models"
+  homework: [HW6]
 
 - week: 13
   day: 4
   lecture: "Tidymodels: resampling and model evaluation"
+  homework: [HW6]
 
 - week: 14
   day: 1
   lab: true
-  topic: "Tidymodels, preprocessing, and baseline evaluation"
+  topic: "Shiny gradebook testing"
 
 - week: 14
   day: 2
   lecture: "Loss functions and numerical optimization"
+  homework: [HW6]
 
 - week: 14
   day: 4
   lecture: "Model fitting with optim()"
+  homework: [HW6]
 
 - week: 15
   day: 1
@@ -190,6 +204,7 @@ schedule:
 - week: 15
   day: 2
   lecture: "Gradient descent and convergence"
+  homework: [HW6]
 
 - week: 15
   day: 4
@@ -198,12 +213,8 @@ schedule:
 - week: 16
   day: 1
   lab: true
-  topic: "Exam 3 practice and review"
+  topic: "Model evaluation and convergence"
 
 - week: 16
   day: 2
-  lecture: "Model fitting and optimization review"
-
-- week: 17
-  day: 5
-  exam: 3
+  lecture: "TBD"

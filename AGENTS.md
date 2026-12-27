@@ -5,7 +5,7 @@
 - Course organization: https://github.com/sta323-sp27
 - Website repository: https://github.com/sta323-sp27/sta323-sp27.github.io
 - Published site: https://sta323-sp27.github.io/
-- The repository root is the course’s `website/` directory. Deployments publish Hugo’s generated `docs/` directory from `main` via GitHub Actions.
+- The repository root is the course’s `website/` directory. GitHub Actions builds Hugo on pushes to `main` and deploys `public/`. Render slide HTML and PDFs locally and include them alongside the QMD files.
 
 ## Architecture Overview
 
@@ -16,8 +16,9 @@ Hugo-based academic course website for Sta 323 "Statistical Computing" (Spring 2
 ## Development Commands
 
 ```bash
+make check          # Validate course data in memory
 make build          # Build HTML slides, PDFs, and Hugo site
-make open           # Build and open docs/index.html in browser
+make open           # Build and open public/index.html in browser
 make push           # Build, commit, and push to git
 make clean          # Remove all generated files
 ```
